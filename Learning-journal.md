@@ -1,7 +1,7 @@
 # Vragenlijst
 
-1. Een goeie leer strategie te kunnen maken om Sveltekit te kunnen beheersen.
+1. Hoe kan ik een goeie leer strategie te kunnen maken om Sveltekit te kunnen beheersen ?
 
-2. Bewijstlast op de juiste orde kunnen opleveren.
+2. Hoe kan ik mijn bewijstlast op de juiste orde kunnen opleveren ?
 
-3. logische stappenplan kunnen maken om complexe interacties te kunnen bouwen.
+3. Hoe kan ik een logische stappenplan maken om complexe interacties te kunnen bouwen ?
